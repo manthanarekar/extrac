@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "extrac",
+    "slug": "tracwell",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.rodiyord.tracwell"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "extrac",
+    "plugins": [
+      "expo-router",
+      "expo-notifications"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "65c24f11-2e2e-4303-92b5-7197158f69fb"
+      }
+    },
+    "owner": "solo-organization"
+  }
+}

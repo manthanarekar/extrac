@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"F:\\\\All files\\\\Expo\\\\extrac\" -Recurse -Force | Select-Object -Property FullName, PSIsContainer | ForEach-Object { if \\($_.PSIsContainer\\) { $_.FullName + \"\\\\\" } else { $_.FullName } } | Sort-Object | Out-String)",
+      "PowerShell(Get-ChildItem -Path \"F:\\\\All files\\\\Expo\\\\extrac\" -Depth 3 -Exclude node_modules | Select-Object -Property Name, @{Name=\"Type\"; Expression={if \\($_.PSIsContainer\\) {\"Folder\"} else {\"File\"}}})",
+      "PowerShell(Get-ChildItem -Path \"F:\\\\All files\\\\Expo\\\\extrac\" -Recurse -Exclude node_modules -Depth 3 | Select-Object -Property @{Name=\"Path\"; Expression={$_.FullName.Replace\\(\"F:\\\\All files\\\\Expo\\\\extrac\\\\\", \"\"\\).Replace\\(\"\\\\\", \"/\"\\)}} | Sort-Object Path | Format-Table -AutoSize)"
+    ]
+  }
+}
